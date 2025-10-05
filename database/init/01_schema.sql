@@ -1,0 +1,1 @@
+-- Django migrations will manage schema.
